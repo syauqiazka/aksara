@@ -26,7 +26,7 @@ Dokumen ini memetakan seluruh rute publik, elemen bersama, dan rute administrati
 | `/tentang` | `src/app/(public)/tentang/page.tsx` | Statis/SSR | Memaparkan sejarah otentik pendiri Ahmad Dahlan, fokus 4 pilar, serta makna filosofis nama & logo yayasan. | **Selesai** |
 | `/program` | `src/app/(public)/program/page.tsx` | Statis/SSR | Menampilkan 8 program aksi resmi lembaga dalam etalase terstruktur berbasis pilar khidmat. | **Selesai** |
 | `/program/[slug]` | `src/app/(public)/program/[slug]/page.tsx` | Dinamis (Params) | Memberikan panduan menyeluruh rincian skema, biaya, dan cara partisipasi pada program tertentu. | **Selesai** |
-| `/portofolio` | `src/app/(public)/portofolio/page.tsx` | Statis/SSR | Menampilkan 6 aplikasi digital Qu (KajianQu, Bank Saku, dsb.) sebagai kontribusi pilar teknologi yayasan. | **Selesai** |
+| `/portofolio` | `src/app/(public)/portofolio/page.tsx` | Statis/SSR | Menampilkan 6 aplikasi digital Qu (KajianQu, Smart Saku Digital, dsb.) sebagai kontribusi pilar teknologi yayasan. | **Selesai** |
 | `/data-sebaran` | `src/app/(public)/data-sebaran/page.tsx` | Dinamis (SSR) | Command center transparansi penyaluran donasi melalui peta nusantara dan 3 tab ledger (Jinan, BUSS, Yatim). | **Selesai (Arah A)** |
 | `/data-sebaran/infak-jinan/[id]` | `src/app/(public)/data-sebaran/infak-jinan/[id]/page.tsx` | Dinamis (Params) | Lembar verifikasi detail donasi per mushaf dan tabel perkembangan hafalan santri penerima manfaat. | **Selesai** |
 | `/laporan` | `src/app/(public)/laporan/page.tsx` | Dinamis (SSR) | Indeks akuntabilitas publik memuat laporan keuangan, realisasi program, dan berkas audit PDF. | **Selesai** |

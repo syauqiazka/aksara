@@ -81,7 +81,7 @@ test.describe("Tahap 4: Sinkronisasi Konten Docx Baru (Kerangka 104457)", () => 
     const main = page.locator("main");
 
     await expect(main.getByRole("heading", { name: "Aplikasi KajianQu" })).toBeVisible();
-    await expect(main.getByRole("heading", { name: "Aplikasi Bank Saku Digital" })).toBeVisible();
+    await expect(main.getByRole("heading", { name: "Aplikasi Smart Saku Digital" })).toBeVisible();
     await expect(main.getByRole("heading", { name: "Aplikasi DiaryQu" })).toBeVisible();
     await expect(main.getByRole("heading", { name: "Aplikasi E-AbsensiQu" })).toBeVisible();
     await expect(main.getByRole("heading", { name: "Aplikasi DKM MasjidQu" })).toBeVisible();

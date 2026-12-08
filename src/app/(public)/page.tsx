@@ -192,7 +192,7 @@ export default async function HomePage() {
                 Pendidikan &amp; Teknologi
               </h3>
               <p className="text-xs text-[var(--ink-600)] leading-relaxed">
-                Beasiswa Pelatihan IT Santri, Pembinaan UMKM Umat, serta Ekosistem 6 Aplikasi Mobile Qu (KajianQu, Bank Saku Digital, DiaryQu, E-AbsensiQu, DKM MasjidQu, SapawargaQu).
+                Beasiswa Pelatihan IT Santri, Pembinaan UMKM Umat, serta Ekosistem 6 Aplikasi Mobile Qu (KajianQu, Smart Saku Digital, DiaryQu, E-AbsensiQu, DKM MasjidQu, SapawargaQu).
               </p>
             </div>
           </div>

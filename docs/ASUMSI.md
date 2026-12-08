@@ -24,7 +24,7 @@ Dokumen ini mencatat asumsi dan keputusan yang diambil oleh Senior Creative Engi
 - Konfirmasi penyaluran dihubungkan langsung ke WhatsApp resmi melalui pre-filled text.
 
 ### 6. Portofolio Produk Aplikasi
-- Menampilkan 6 aplikasi resmi: *KajianQu, Bank Saku Digital, DiaryQu, E-AbsensiQu, DKM MasjidQu, SapawargaQu*.
+- Menampilkan 6 aplikasi resmi: *KajianQu, Smart Saku Digital, DiaryQu, E-AbsensiQu, DKM MasjidQu, SapawargaQu*.
 - Mockup divisualisasikan menggunakan CSS/SVG UI wireframe yang estetik dan jujur, bukan foto stok generik palsu.
 - Tautan Google Play Store diberi status `[KONFIRMASI]` sampai tautan rilis APK/Play Store diberikan oleh pengurus.
 

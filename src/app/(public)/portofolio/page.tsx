@@ -6,7 +6,7 @@ import PortfolioClient from "@/components/portfolio/PortfolioClient";
 export const metadata: Metadata = {
   title: "Portofolio Produk Teknologi Dakwah | Yayasan Sahabat Aksara",
   description:
-    "Ekosistem 6 aplikasi digital: KajianQu, Bank Saku Digital, DiaryQu, E-AbsensiQu, DKM MasjidQu, dan SapawargaQu yang dikembangkan oleh Yayasan Sahabat Aksara.",
+    "Ekosistem 6 aplikasi digital: KajianQu, Smart Saku Digital, DiaryQu, E-AbsensiQu, DKM MasjidQu, dan SapawargaQu yang dikembangkan oleh Yayasan Sahabat Aksara.",
   alternates: {
     canonical: "/portofolio",
   },

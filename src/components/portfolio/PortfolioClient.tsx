@@ -100,7 +100,7 @@ export default function PortfolioClient({ apps }: PortfolioClientProps) {
                   ))}
                 </div>
 
-                {/* THE REQUESTED PARTNERSHIP CALLOUT BOX (For Bank Saku Digital, E-AbsensiQu, SapawargaQu) */}
+                {/* THE REQUESTED PARTNERSHIP CALLOUT BOX (For Smart Saku Digital, E-AbsensiQu, SapawargaQu) */}
                 {app.partnershipNote && (
                   <div className="mt-6 p-4 rounded-2xl bg-gradient-to-r from-[var(--gold-400)]/20 via-[var(--gold-500)]/15 to-[var(--gold-400)]/20 border-2 border-[var(--gold-500)]/40 text-[var(--ink-900)] space-y-1.5 shadow-xs">
                     <p className="text-xs sm:text-[13px] font-bold text-[var(--green-950)] leading-snug">

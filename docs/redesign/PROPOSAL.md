@@ -171,7 +171,7 @@ Sebelum merombak halaman spesifik, seluruh antarmuka disatukan dalam satu bahasa
 > **Tujuan Halaman**: Menampilkan 6 aplikasi digital Qu sebagai kontribusi nyata pilar teknologi yayasan bagi umat.
 
 - **Pola Tata Letak (Direkomendasikan)**:
-  - Menampilkan 6 aplikasi resmi (*KajianQu, Bank Saku Digital, DiaryQu, E-AbsensiQu, DKM MasjidQu, SapawargaQu*).
+  - Menampilkan 6 aplikasi resmi (*KajianQu, Smart Saku Digital, DiaryQu, E-AbsensiQu, DKM MasjidQu, SapawargaQu*).
   - Menggantikan kartu template biasa dengan **Editorial Device Showcase**: Mockup layar handphone presisi (SVG/CSS wireframe elegan), takarir fitur utama, status versi APK/Play Store, dan tombol "Pelajari Ekosistem Aplikasi".
 
 ---

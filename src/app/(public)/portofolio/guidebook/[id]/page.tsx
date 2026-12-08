@@ -1,7 +1,7 @@
 import { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { notFound } from "next/navigation";
+import { notFound, redirect } from "next/navigation";
 import { portfolioContent } from "@/content/portfolio";
 import {
   ArrowLeft,
@@ -18,7 +18,8 @@ interface GuidebookPageProps {
 
 export async function generateMetadata({ params }: GuidebookPageProps): Promise<Metadata> {
   const { id } = await params;
-  const app = portfolioContent.find((p) => p.id === id);
+  const normalizedId = id === "banksaku" ? "smartsaku" : id;
+  const app = portfolioContent.find((p) => p.id === normalizedId);
   if (!app) return { title: "Guidebook Tidak Ditemukan" };
 
   return {
@@ -29,6 +30,9 @@ export async function generateMetadata({ params }: GuidebookPageProps): Promise<
 
 export default async function GuidebookPage({ params }: GuidebookPageProps) {
   const { id } = await params;
+  if (id === "banksaku") {
+    redirect("/portofolio/guidebook/smartsaku");
+  }
   const app = portfolioContent.find((p) => p.id === id);
 
   if (!app || !app.hasGuidebook) {
